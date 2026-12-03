@@ -1,0 +1,14 @@
+# --- Datos locales del gestor ---
+firewall_registro.json
+firewall_registro.json.bak
+firewall_registro.json.corrupt-*
+firewall_registro.json.*.tmp
+*.tmp
+
+# --- Editores / IDE ---
+.vscode/
+.idea/
+*.code-workspace
+
+# --- Paquetes de entrega locales ---
+*.zip
